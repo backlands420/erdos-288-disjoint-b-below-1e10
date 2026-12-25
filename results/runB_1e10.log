@@ -1,0 +1,6 @@
+B: checkpoints ready, mmax=24
+B=10000000000 candidates=590 ambiguous=0 lemma=0 survivors=0 total_k=43455709978
+
+real	12m15.498s
+user	47m5.811s
+sys	0m0.219s
